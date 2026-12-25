@@ -23,7 +23,9 @@ I'm an HNDIT student at **SLIATE – ATI Kegalle (2025 Batch)**, passionate abou
 - Java
 - HTML5
 - CSS3
-- JavaScript (Beginner)
+- JavaScript (Beginner) 
+- Object-Oriented Programming (OOP)
+
 
 **Operating Systems**
 - Linux
