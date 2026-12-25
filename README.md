@@ -1,39 +1,48 @@
 
-# Hi, I'm Ashoka Niroshan 👋
+# 👋 Hi, I'm Ashoka Niroshan
 
 ### HNDIT Student | Aspiring IT Professional | Linux Enthusiast
 
 Welcome to my GitHub profile!
 
-I'm an HNDIT student at **SLIATE – ATI Kegalle (2025 Batch)**, passionate about Information Technology, programming, and exploring modern technologies.
+I'm an HNDIT student at **SLIATE – ATI Kegalle (2025 Batch)**, passionate about Information Technology, programming, and modern technologies.
 
 ## 👨‍💻 About Me
 
-- 🎓 Pursuing HNDIT at SLIATE ATI Kegalle.
-- 💻 Learning Java and Object-Oriented Programming.
+- 🎓 HNDIT Student at SLIATE ATI Kegalle.
+- 💻 Currently learning Java and Object-Oriented Programming.
 - 🌐 Exploring HTML, CSS, and JavaScript.
-- 🐧 Linux user (Linux Mint).
+- 🐧 Using Linux Mint as my operating system.
 - 🐍 Planning to learn Python.
-- 🚀 Interested in DevOps, Linux, and Cloud Computing.
+- 🚀 Interested in DevOps Engineering.
 - 📚 Always learning and improving my technical skills.
 
-## 🛠️ Technologies I'm Learning
+## 🛠️ Technologies & Skills
 
+**Programming & Web Development**
 - Java
 - HTML5
 - CSS3
-- JavaScript
-- Object-Oriented Programming
-- Linux
+- JavaScript (Beginner)
 
-## 🎯 Current Goals
+**Operating Systems**
+- Linux
+- Linux Mint
+
+**Currently Exploring**
+- Python
+- Git & GitHub
+- DevOps
+- Cloud Computing
+
+## 🎯 My Goals
 
 - Improve my programming skills.
-- Build practical software and web projects.
-- Learn Git and GitHub.
-- Explore Linux System Administration.
-- Start my DevOps learning journey.
-- Learn Python and Cloud Technologies.
+- Build real-world software projects.
+- Develop Linux administration skills.
+- Learn Python and Bash scripting.
+- Explore Docker and CI/CD.
+- Start my journey in DevOps Engineering.
 
 ## 🎓 Education
 
@@ -45,7 +54,7 @@ Advanced Technological Institute (ATI), Kegalle
 
 2025 Batch
 
-## 🌱 Interests
+## 🌱 Areas of Interest
 
 - Software Development
 - Web Development
@@ -56,5 +65,5 @@ Advanced Technological Institute (ATI), Kegalle
 
 ## 🤝 Let's Connect
 
-I'm always interested in learning, collaborating, and connecting with people in the technology community.
+I'm always open to learning, sharing knowledge, and connecting with people in the technology community.
 
